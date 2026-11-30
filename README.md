@@ -1,6 +1,7 @@
 # Biometric Attendance: An Agentic AI Assistant
 
 An assistant that turns a passive biometric attendance system into a proactive one. It answers student attendance questions in plain language, grounds answers in the college attendance policy (RAG), detects irregularities, sends early alerts, and keeps an audit trail for every action.
+Live demo: https://anantanya1423.github.io/biometric-attendance-agent/
 
 > **Status:** working prototype on **synthetic data**. Experimental evaluation is planned and not yet done.
 
