@@ -1,5 +1,0 @@
-# core prototype needs nothing (standard library only)
-# optional:
-anthropic        # LLM-phrased answers
-fastapi
-uvicorn          # for api.py
